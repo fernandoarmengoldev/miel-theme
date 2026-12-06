@@ -1,0 +1,55 @@
+// Miel — a dark terminal colour scheme in honey and amber tones
+// Explicit module list: with -c and no "modules", fastfetch only prints the logo
+{
+  "logo": {
+    "color": {
+      "1": "#d4a238",
+      "2": "#c98a3a"
+    }
+  },
+  "display": {
+    "color": {
+      "keys": "#e1b454",
+      "title": "#d69e55",
+      "separator": "#5c5240"
+    },
+    "percent": {
+      "color": {
+        "green": "#cb9a67",
+        "yellow": "#e4a828",
+        "red": "#c96261"
+      }
+    }
+  },
+  "modules": [
+    "title",
+    "separator",
+    "os",
+    "host",
+    "kernel",
+    "uptime",
+    "packages",
+    "shell",
+    "display",
+    "de",
+    "wm",
+    "wmtheme",
+    "theme",
+    "icons",
+    "font",
+    "cursor",
+    "terminal",
+    "terminalfont",
+    "cpu",
+    "gpu",
+    "memory",
+    "swap",
+    "disk",
+    "localip",
+    "battery",
+    "poweradapter",
+    "locale",
+    "break",
+    "colors"
+  ]
+}

@@ -1,0 +1,32 @@
+# Miel — a dark terminal colour scheme in honey and amber tones
+[colors.primary]
+foreground = "#e6dbc0"
+background = "#1c1810"
+
+[colors.cursor]
+text = "#1c1810"
+cursor = "#e1b454"
+
+[colors.selection]
+text = "#f3ecdc"
+background = "#715110"
+
+[colors.normal]
+black   = "#2b251a"
+red     = "#c96261"
+green   = "#cb9a67"
+yellow  = "#e4a828"
+blue    = "#a3876f"
+magenta = "#d78c2c"
+cyan    = "#c9b473"
+white   = "#cfc6b0"
+
+[colors.bright]
+black   = "#5c5240"
+red     = "#cf8484"
+green   = "#d1ae89"
+yellow  = "#e1b454"
+blue    = "#b19c8a"
+magenta = "#d69e55"
+cyan    = "#d1c294"
+white   = "#f3ecdc"
